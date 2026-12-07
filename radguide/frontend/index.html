@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RadGuide | Clear answers about medical imaging and your health</title>
+<meta name="description" content="Personalized, referenced explanations of medical imaging and health questions.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="RadGuide home">
+      <span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg></span>
+      <span class="name">RadGuide</span><span class="tag">Medical imaging, explained</span>
+    </a>
+    <button id="status" class="chip-status" type="button" aria-live="polite" title="AI connection status"><span class="dot"></span><span id="statusText">Checking…</span></button>
+  </div>
+</header>
+<div id="notice" class="notice-bar" role="alert" hidden></div>
+
+<main class="wrap layout">
+  <aside class="card profile" aria-label="Your profile">
+    <div class="card-head"><h2>Your profile</h2><button class="link" id="resetProfile" type="button">Reset</button></div>
+    <p class="muted small">Answers are written for you. Settings are saved on this device.</p>
+
+    <div class="field"><span class="lbl">I am a</span>
+      <div class="seg three" data-key="role" role="group" aria-label="Role">
+        <button type="button" data-v="patient">Patient</button><button type="button" data-v="student">Student</button><button type="button" data-v="clinician">Clinician</button></div></div>
+
+    <div class="field"><label class="lbl" for="expertise">Expertise</label>
+      <select id="expertise"><option value="layperson">Layperson</option><option value="intermediate">Intermediate</option><option value="expert">Expert</option></select>
+      <span class="muted small" id="expHelp"></span></div>
+
+    <div class="row2">
+      <div class="field"><label class="lbl" for="language">Language</label><select id="language"><option>English</option><option>Spanish</option><option>French</option><option>Portuguese</option><option>Chinese</option><option>Arabic</option><option>Hindi</option></select></div>
+      <div class="field"><label class="lbl" for="reading_level">Reading level</label><select id="reading_level"><option>6th grade</option><option selected>8th grade</option><option>High school</option><option>College</option><option>Professional</option></select></div>
+    </div>
+
+    <div class="field"><span class="lbl">Detail</span><div class="seg" data-key="length" role="group"><button type="button" data-v="brief">Brief</button><button type="button" data-v="detailed">Detailed</button></div></div>
+    <div class="field"><span class="lbl">Style</span><div class="seg" data-key="format" role="group"><button type="button" data-v="bullets">Bullets</button><button type="button" data-v="narrative">Narrative</button></div></div>
+    <div class="field"><label class="lbl" for="specialty">Area of interest</label><select id="specialty"><option value="">None</option><option>Musculoskeletal</option><option>Neuro</option><option>Chest</option><option>Cardiac</option><option>Abdominal</option></select></div>
+
+    <label class="consent"><input type="checkbox" id="consent"><span>I will not enter names, birth dates, record numbers or other identifying details.</span></label>
+  </aside>
+
+  <section class="content">
+    <div class="card ask">
+      <div class="card-head"><h2>Ask a question</h2><span class="muted small" id="counter">0 / 4000</span></div>
+      <textarea id="request" rows="4" maxlength="4000" aria-label="Your question" placeholder="Ask about a scan, a report, a symptom or a test. For example: “What does a 6 mm ground-glass nodule on my chest CT mean?”"></textarea>
+      <div class="examples" role="group" aria-label="Example questions">
+        <button type="button" class="chip" data-ex="0">Chest CT nodule</button><button type="button" class="chip" data-ex="1">MRI vs CT for stroke</button>
+        <button type="button" class="chip" data-ex="2">Low back pain imaging</button><button type="button" class="chip" data-ex="3">Do I need an MRI for knee pain?</button>
+      </div>
+      <details class="more"><summary>Add details (optional)</summary>
+        <div class="row2">
+          <div class="field"><label class="lbl" for="diagnosis">Doctor's diagnosis</label><input id="diagnosis" type="text" maxlength="300" placeholder="e.g. Ground-glass nodule, right upper lobe"></div>
+          <div class="field"><label class="lbl" for="symptoms">Symptoms</label><input id="symptoms" type="text" maxlength="300" placeholder="e.g. cough, fever, chest pain"></div>
+        </div>
+        <div class="mods" role="group" aria-label="Imaging type"><span class="lbl">Imaging type</span>
+          <button type="button" class="chip tog" data-mod="xray">X-ray</button><button type="button" class="chip tog" data-mod="ct">CT</button>
+          <button type="button" class="chip tog" data-mod="mri">MRI</button><button type="button" class="chip tog" data-mod="ultrasound">Ultrasound</button></div>
+      </details>
+      <div class="actions"><button id="generate" class="primary" type="button">Get my answer</button><span id="progress" class="progress" aria-live="polite"></span></div>
+      <p class="privacy muted small">Please do not include personal identifiers. Any that are detected are removed before processing.</p>
+      <div id="error" class="error" role="alert" hidden></div>
+    </div>
+
+    <div id="empty" class="empty">
+      <div><h3>Clear, referenced answers</h3><p>Explanations matched to your question, your expertise and your language.</p></div>
+      <div><h3>Imaging, illustrated</h3><p>Labeled diagrams and links to real example scans when they help.</p></div>
+      <div><h3>Know what to ask</h3><p>Suggested next steps and questions to bring to your clinician.</p></div>
+    </div>
+
+    <div id="results" hidden>
+      <div class="tabs" id="tabs" role="tablist" aria-label="Report versions"></div>
+      <article class="report" id="report"></article>
+      <div class="card refine">
+        <h2>Refine this answer</h2>
+        <div class="quick">
+          <button type="button" class="chip" data-q="Simplify this">Simplify</button><button type="button" class="chip" data-q="Add more technical detail">More detail</button>
+          <button type="button" class="chip" data-q="Make it shorter">Shorter</button><button type="button" class="chip" data-q="Focus on next steps">Next steps</button>
+          <button type="button" class="chip" data-q="Translate to Spanish">Translate to Spanish</button></div>
+        <div class="refine-row"><input id="instruction" type="text" maxlength="300" aria-label="Refinement instruction" placeholder="Or type your own, e.g. “Explain the second point in more detail”"><button id="refineBtn" class="primary" type="button">Refine</button></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="wrap foot-note">RadGuide is an educational tool and does not provide medical advice, diagnosis or treatment. In an emergency, call your local emergency number.</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>

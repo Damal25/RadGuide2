@@ -1,0 +1,92 @@
+{
+ "patient": {
+  "request": "My chest CT report says '6 mm ground-glass nodule'. What does that mean?",
+  "answer": {
+   "direct_answer": "A ground-glass nodule is a small hazy area in the lung on CT; many are harmless or temporary, and a repeat scan is often used to see whether it persists.",
+   "summary": "A ground-glass nodule is a small hazy spot in the lung seen on CT. Many are harmless and some go away on their own. Your doctor will decide how closely to watch it [KB-CHEST-GGN].",
+   "key_findings": [
+    {
+     "term": "ground-glass nodule",
+     "explanation": "A hazy area that looks like frosted glass on CT. A repeat scan after several months is often used to see whether it is still there [KB-CHEST-GGN].",
+     "basis": "kb"
+    }
+   ],
+   "next_steps": [
+    "Ask your doctor whether and when a repeat CT is needed."
+   ],
+   "questions_for_doctor": [
+    "Does my smoking history change how often I need scans?",
+    "Who will contact me about the follow-up scan?"
+   ],
+   "cardiology_followup": "No cardiologist intervention required.",
+   "sources_used": [
+    "KB-CHEST-GGN"
+   ],
+   "confidence": "high",
+   "knowledge_basis": "knowledge_base",
+   "visuals": [
+    "chest_ct:nodule"
+   ],
+   "image_search_terms": "ground-glass nodule chest CT"
+  }
+ },
+ "student": {
+  "request": "Compare MRI vs CT for suspected stroke.",
+  "answer": {
+   "direct_answer": "Non-contrast head CT is usually first in suspected stroke because it is fast and excludes hemorrhage; MRI diffusion is more sensitive for early ischemia but slower and less available.",
+   "summary": "Non-contrast head CT is usually first because it is fast and excludes hemorrhage; MRI diffusion imaging is more sensitive for early ischemia but slower and less available [KB-STROKE].",
+   "key_findings": [
+    {
+     "term": "CT vs MRI",
+     "explanation": "CT: speed, bleed detection, CT angiography for large-vessel occlusion. MRI-DWI: higher sensitivity for small or early infarcts [KB-STROKE][KB-MOD-MRI].",
+     "basis": "kb"
+    }
+   ],
+   "next_steps": [
+    "Review how imaging fits into time-critical stroke pathways."
+   ],
+   "questions_for_doctor": [
+    "Which clinical findings would make MRI preferable to CT?"
+   ],
+   "cardiology_followup": "No cardiologist intervention required.",
+   "sources_used": [
+    "KB-STROKE",
+    "KB-MOD-MRI"
+   ],
+   "confidence": "high",
+   "knowledge_basis": "knowledge_base",
+   "visuals": [
+    "brain_ct:infarct"
+   ],
+   "image_search_terms": "acute ischemic stroke CT MRI"
+  }
+ },
+ "clinician": {
+  "request": "Which imaging is appropriate for a 45-year-old with acute low back pain and no red flags?",
+  "answer": {
+   "direct_answer": "Without red flags, imaging is usually not appropriate in the first 6 weeks of acute low back pain; consider lumbar MRI if red flags appear.",
+   "summary": "Imaging is usually not appropriate in the first 6 weeks without red flags; reassess if red flags appear or symptoms persist [KB-LBP].",
+   "key_findings": [
+    {
+     "term": "acute low back pain, no red flags",
+     "explanation": "Initial imaging usually not indicated. If red flags develop, lumbar MRI is generally preferred over CT [KB-LBP].",
+     "basis": "kb"
+    }
+   ],
+   "next_steps": [
+    "Document red-flag screening; revisit if neurological deficit, fever, trauma or cancer history emerges."
+   ],
+   "questions_for_doctor": [],
+   "cardiology_followup": "No cardiologist intervention required.",
+   "sources_used": [
+    "KB-LBP"
+   ],
+   "confidence": "high",
+   "knowledge_basis": "knowledge_base",
+   "visuals": [
+    "spine_mri:normal"
+   ],
+   "image_search_terms": "lumbar spine MRI"
+  }
+ }
+}

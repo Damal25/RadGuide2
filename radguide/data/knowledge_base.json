@@ -1,0 +1,780 @@
+[
+ {
+  "id": "KB-MOD-XRAY",
+  "title": "X-ray (radiography): what it shows",
+  "source": "RadGuide curated summary (original text; verify with MedlinePlus / ACR)",
+  "modality": [
+   "xray"
+  ],
+  "audience": "all",
+  "text": "An X-ray sends a small amount of radiation through the body to make a flat 2D picture. Dense tissue such as bone looks white, air-filled lungs look dark, and soft tissue looks gray. X-rays are quick and widely available. They are good for fractures, pneumonia, and some lung or heart-size questions. They are less good at showing soft tissue detail, so a doctor may follow up with CT, MRI, or ultrasound.",
+  "tags": [
+   "x-ray",
+   "xray",
+   "radiograph",
+   "chest film",
+   "plain film"
+  ],
+  "visual": "chest_xray:normal"
+ },
+ {
+  "id": "KB-MOD-CT",
+  "title": "CT scan: what it shows",
+  "source": "RadGuide curated summary (original text; verify with MedlinePlus / ACR)",
+  "modality": [
+   "ct"
+  ],
+  "audience": "all",
+  "text": "A CT (computed tomography) scan uses X-rays and a computer to build cross-sectional slices of the body. It is fast and shows bone, lungs, blood in the brain, and many emergencies well. It uses more radiation than a plain X-ray. Contrast dye given by vein can highlight blood vessels and some lesions. CT is often the first test in emergencies such as suspected stroke bleeding, trauma, or pulmonary embolism.",
+  "tags": [
+   "ct",
+   "cat scan",
+   "computed tomography",
+   "contrast"
+  ],
+  "visual": ""
+ },
+ {
+  "id": "KB-MOD-MRI",
+  "title": "MRI: what it shows",
+  "source": "RadGuide curated summary (original text; verify with MedlinePlus / ACR)",
+  "modality": [
+   "mri"
+  ],
+  "audience": "all",
+  "text": "MRI uses a strong magnet and radio waves, not radiation, to make detailed pictures of soft tissue such as brain, spinal cord, discs, muscles, ligaments and joints. It takes longer than CT (often 20 to 60 minutes) and is loud. People with some implants or pacemakers need a safety check first. MRI is especially useful for the brain, spine and joints and for finding small or early changes CT can miss.",
+  "tags": [
+   "mri",
+   "magnetic resonance"
+  ],
+  "visual": ""
+ },
+ {
+  "id": "KB-MOD-US",
+  "title": "Ultrasound: what it shows",
+  "source": "RadGuide curated summary (original text; verify with MedlinePlus / ACR)",
+  "modality": [
+   "ultrasound"
+  ],
+  "audience": "all",
+  "text": "Ultrasound uses sound waves and no radiation. It is the usual first test for pregnancy, gallbladder, kidney, thyroid and many blood-vessel questions, and echocardiography is the ultrasound of the heart. Image quality depends on body size and the operator, and sound waves do not pass well through air or bone.",
+  "tags": [
+   "ultrasound",
+   "sonogram",
+   "echo",
+   "pregnancy scan"
+  ],
+  "visual": ""
+ },
+ {
+  "id": "KB-CHEST-GGN",
+  "title": "Lung nodules and ground-glass nodules (Fleischner-style overview)",
+  "source": "RadGuide curated summary of widely taught Fleischner Society 2017 principles (original text; confirm with the current guideline)",
+  "modality": [
+   "ct"
+  ],
+  "audience": "all",
+  "text": "A lung nodule is a small round spot, under 3 cm, seen on chest imaging. Most are benign, such as old scars or infection. A ground-glass nodule looks hazy, like frosted glass, because air spaces are partly filled but blood vessels remain visible. Many are temporary and disappear. A ground-glass nodule 6 mm or larger that persists is usually watched with CT at 6 to 12 months to confirm it is still there, then followed less often over several years. Follow-up depends on size, appearance, smoking history and other risks, so the radiologist and doctor choose the schedule. A report that mentions a nodule does not by itself mean cancer.",
+  "tags": [
+   "ground-glass",
+   "nodule",
+   "spot on lung",
+   "pulmonary nodule",
+   "lung nodule",
+   "chest ct",
+   "fleischner"
+  ],
+  "visual": "chest_ct:nodule"
+ },
+ {
+  "id": "KB-LBP",
+  "title": "Imaging for acute low back pain",
+  "source": "RadGuide curated summary of widely taught ACR Appropriateness Criteria principles (original text; confirm with ACR)",
+  "modality": [
+   "mri",
+   "xray",
+   "ct"
+  ],
+  "audience": "clinician",
+  "text": "For acute or subacute low back pain with no red flags, imaging is usually not appropriate in the first 6 weeks, because most cases improve with time and findings such as disc bulges are common in people without pain. Imaging is considered when red flags are present: major trauma, suspected cancer, infection, fever, unexplained weight loss, immunosuppression, progressive weakness or numbness, or loss of bladder or bowel control. In that setting MRI of the lumbar spine is generally preferred; CT is an alternative if MRI cannot be done.",
+  "tags": [
+   "back pain",
+   "lumbar",
+   "sciatica",
+   "spine",
+   "low back"
+  ],
+  "visual": "spine_mri:normal"
+ },
+ {
+  "id": "KB-STROKE",
+  "title": "Imaging for suspected acute stroke",
+  "source": "RadGuide curated summary of widely taught AHA/ASA and ACR principles (original text; confirm with the guidelines)",
+  "modality": [
+   "ct",
+   "mri"
+  ],
+  "audience": "all",
+  "text": "Suspected stroke is an emergency: call emergency services immediately. Non-contrast head CT is usually done first because it is fast and rules out bleeding. CT angiography looks for a blocked large vessel. MRI with diffusion imaging is more sensitive for early ischemic stroke but is slower and less available. Treatment decisions are time-critical, so imaging must not delay emergency care.",
+  "tags": [
+   "stroke",
+   "brain attack",
+   "face drooping",
+   "tia",
+   "slurred speech"
+  ],
+  "visual": "brain_ct:infarct"
+ },
+ {
+  "id": "KB-CHEST-PAIN",
+  "title": "Chest pain and common heart tests",
+  "source": "RadGuide curated summary (original text; verify with MedlinePlus / AHA)",
+  "modality": [
+   "xray",
+   "ct",
+   "ultrasound"
+  ],
+  "audience": "all",
+  "text": "New chest pain with shortness of breath, sweating, pain spreading to the arm or jaw, or fainting needs emergency care. Common first tests are an ECG, blood tests for heart muscle injury, and a chest X-ray. Depending on the situation, doctors may add an echocardiogram (heart ultrasound), a stress test, coronary CT angiography, or invasive angiography. A chest X-ray or CT report that mentions the heart size or calcium needs interpretation by a clinician.",
+  "tags": [
+   "chest pain",
+   "angina",
+   "heart attack",
+   "ecg",
+   "stress test"
+  ],
+  "visual": "heart_echo:normal"
+ },
+ {
+  "id": "KB-CARDIO-WHEN",
+  "title": "When a cardiology referral is typically considered",
+  "source": "RadGuide curated summary (original text; verify with AHA / ACC patient resources)",
+  "modality": [],
+  "audience": "all",
+  "text": "A cardiologist is typically involved when a doctor diagnoses a heart or blood-vessel condition such as coronary artery disease, heart attack, heart failure, an abnormal heart rhythm, a heart valve problem, cardiomyopathy, inflammation of the heart or its lining, or an aortic aneurysm. Diagnoses of other body systems, such as a back sprain or an infection of the urinary tract, usually do not need cardiology unless the doctor finds a heart link.",
+  "tags": [
+   "cardiologist",
+   "heart doctor",
+   "cardiology referral"
+  ],
+  "visual": ""
+ },
+ {
+  "id": "KB-REPORT-READING",
+  "title": "How to read a radiology report",
+  "source": "RadGuide curated summary (original text; verify with RadiologyInfo.org)",
+  "modality": [],
+  "audience": "patient",
+  "text": "A report usually has Technique, Comparison, Findings and Impression. The Impression is the radiologist's short conclusion and is the best place to start. Words such as unremarkable or no acute abnormality are reassuring. Words such as stable mean unchanged from an earlier scan. Wording such as cannot exclude or correlate clinically means the radiologist wants the doctor to combine the image with symptoms and tests. Many reports list incidental findings, which are unrelated things found by chance and are often harmless but should be reviewed.",
+  "tags": [
+   "radiology report",
+   "impression",
+   "findings",
+   "how to read"
+  ],
+  "visual": ""
+ },
+ {
+  "id": "KB-INCIDENTAL",
+  "title": "Incidental findings",
+  "source": "RadGuide curated summary (original text)",
+  "modality": [],
+  "audience": "all",
+  "text": "An incidental finding is something seen on imaging that was not the reason for the scan, such as a small kidney cyst or a thyroid nodule. Most are benign. Some need follow-up imaging or a specialist visit, and the radiologist often states a recommendation in the report. Ask your doctor which incidental findings, if any, need action.",
+  "tags": [
+   "incidental",
+   "incidentaloma",
+   "found by chance"
+  ],
+  "visual": ""
+ },
+ {
+  "id": "KB-SAFETY",
+  "title": "Radiation, contrast and pregnancy: general safety points",
+  "source": "RadGuide curated summary (original text; verify with ACR Manual on Contrast Media)",
+  "modality": [
+   "xray",
+   "ct",
+   "mri",
+   "ultrasound"
+  ],
+  "audience": "all",
+  "text": "Tell the imaging team about pregnancy, kidney disease, allergies, diabetes medicines, and implanted devices before a scan. Ultrasound and MRI do not use ionizing radiation. CT and X-ray do, and doctors weigh benefit against dose, especially for children and pregnancy. Contrast dye can rarely cause allergic reactions and can affect kidneys, so the team may check kidney function first.",
+  "tags": [
+   "radiation",
+   "pregnancy",
+   "allergy",
+   "safety"
+  ],
+  "visual": ""
+ },
+ {
+  "id": "KB-DATA-LIMITS",
+  "title": "What the symptom dataset can and cannot do",
+  "source": "RadGuide project documentation",
+  "modality": [],
+  "audience": "all",
+  "text": "The symptom dataset used by RadGuide lists diseases and which symptoms were present, so it can show which diseases tend to go with a set of symptoms. It does not define or explain diseases (for example, it does not explain what lymphoma is), does not include imaging findings, test results, severity, age or sex, and cannot confirm a diagnosis. For that reason pattern matches are shown only as educational context and every explanation must come from the curated knowledge base or be marked as not available.",
+  "tags": [
+   "dataset",
+   "limitations"
+  ],
+  "visual": ""
+ },
+ {
+  "id": "KB-CXR-PNEUMONIA",
+  "title": "Pneumonia on a chest X-ray",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "xray",
+   "ct"
+  ],
+  "audience": "all",
+  "tags": [
+   "pneumonia",
+   "consolidation",
+   "infiltrate",
+   "airspace opacity",
+   "cough fever chest x-ray",
+   "lung infection"
+  ],
+  "visual": "chest_xray:consolidation",
+  "text": "Pneumonia usually appears on a chest X-ray as a whitish patch (consolidation or airspace opacity) in part of the normally dark lung, because the air spaces are filled with fluid and inflammatory cells. It can involve one lobe or several areas. A chest X-ray is the usual first imaging test; CT is reserved for unclear cases, complications such as an abscess or effusion, or pneumonia that does not improve. Findings can lag behind symptoms, so a normal early X-ray does not fully exclude pneumonia. A follow-up X-ray is not always needed after recovery, and doctors may repeat it in some people, such as older smokers, to make sure the area cleared."
+ },
+ {
+  "id": "KB-PNEUMOTHORAX",
+  "title": "Pneumothorax (collapsed lung)",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "xray",
+   "ct"
+  ],
+  "audience": "all",
+  "tags": [
+   "pneumothorax",
+   "collapsed lung",
+   "air around lung"
+  ],
+  "visual": "chest_xray:pneumothorax",
+  "text": "A pneumothorax is air between the lung and the chest wall. On a chest X-ray it shows as a thin visible lung edge with no lung markings beyond it. Chest X-ray is the usual test, ultrasound is quick at the bedside, and CT shows small or complex cases. Management depends on size, symptoms and cause; small ones may be watched, larger ones may need drainage. Sudden chest pain with breathlessness needs urgent medical care."
+ },
+ {
+  "id": "KB-PLEURAL-EFFUSION",
+  "title": "Pleural effusion on imaging",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "xray",
+   "ultrasound",
+   "ct"
+  ],
+  "audience": "all",
+  "tags": [
+   "pleural effusion",
+   "fluid around lung",
+   "blunted costophrenic angle",
+   "fluid in chest"
+  ],
+  "visual": "chest_xray:effusion",
+  "text": "A pleural effusion is extra fluid between the lung and chest wall. On an upright chest X-ray it often shows as a white layer at the base of the lung with blunting of the sharp angle where the diaphragm meets the ribs. Ultrasound confirms fluid, estimates the amount and guides drainage. Causes include heart failure, infection, cancer and inflammation, so the doctor looks for the cause rather than treating the finding alone."
+ },
+ {
+  "id": "KB-FRACTURE",
+  "title": "Imaging a suspected fracture",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "xray",
+   "ct",
+   "mri"
+  ],
+  "audience": "all",
+  "tags": [
+   "fracture",
+   "broken bone",
+   "break",
+   "crack",
+   "wrist",
+   "arm",
+   "leg",
+   "stress fracture"
+  ],
+  "visual": "fracture:break",
+  "text": "A plain X-ray, usually in at least two views, is the first test for a suspected fracture and shows a dark line or step in the bone. CT gives more detail for complex joints, the spine and the pelvis. MRI can find fractures not visible on X-ray, including stress fractures and some hip, wrist (scaphoid) and knee injuries. Treatment depends on the bone, how displaced the fragments are and the person's age and activity, and is decided by the treating clinician."
+ },
+ {
+  "id": "KB-ANKLE-KNEE-RULES",
+  "title": "When an ankle or knee injury needs an X-ray",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "xray"
+  ],
+  "audience": "clinician",
+  "tags": [
+   "ottawa ankle rules",
+   "ottawa knee rules",
+   "ankle sprain",
+   "twisted ankle",
+   "knee injury x-ray"
+  ],
+  "visual": "",
+  "text": "Clinical decision rules help avoid unnecessary X-rays. The Ottawa ankle rules suggest an X-ray if there is pain near the ankle or midfoot together with bone tenderness at specific points or inability to take four steps both right after the injury and at the exam. The Ottawa knee rules suggest an X-ray for features such as age 55 or older, tenderness at the kneecap or fibular head, inability to bend to 90 degrees, or inability to take four steps. These rules are screening tools, not a substitute for examination."
+ },
+ {
+  "id": "KB-KNEE-MRI",
+  "title": "Knee injuries: when MRI helps",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "xray",
+   "mri"
+  ],
+  "audience": "all",
+  "tags": [
+   "knee",
+   "acl",
+   "meniscus",
+   "ligament",
+   "torn meniscus",
+   "knee mri",
+   "knee pain"
+  ],
+  "visual": "",
+  "text": "For knee injury, an X-ray comes first to look for fracture and arthritis. MRI is best for soft tissue: the ACL and other ligaments, the menisci (cartilage cushions) and cartilage. MRI is usually considered when an exam suggests a ligament or meniscus injury, when the knee locks or gives way, or when pain persists despite initial care. Many people have meniscal or cartilage changes on MRI without symptoms, so findings are interpreted with the exam. MRI is not needed for every knee injury."
+ },
+ {
+  "id": "KB-SHOULDER",
+  "title": "Shoulder pain and rotator cuff imaging",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "xray",
+   "ultrasound",
+   "mri"
+  ],
+  "audience": "all",
+  "tags": [
+   "shoulder",
+   "rotator cuff",
+   "shoulder mri",
+   "tendon tear"
+  ],
+  "visual": "",
+  "text": "X-ray is the usual first test for shoulder pain and shows bone, arthritis and calcium deposits. Ultrasound and MRI show the rotator cuff tendons; ultrasound is quick and dynamic, MRI gives a fuller picture of tendons, labrum and cartilage. Partial tendon changes are common with age and often do not cause symptoms, so treatment depends on symptoms and function."
+ },
+ {
+  "id": "KB-HEADACHE",
+  "title": "Headache: when imaging is needed",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "ct",
+   "mri"
+  ],
+  "audience": "all",
+  "tags": [
+   "headache",
+   "migraine",
+   "thunderclap",
+   "head scan",
+   "brain scan for headache"
+  ],
+  "visual": "brain_ct:normal",
+  "text": "Most headaches, including migraine and tension-type headache, do not need brain imaging when the exam is normal. Imaging is considered with red flags: a sudden severe 'thunderclap' headache, new neurological signs, headache after age 50, fever with neck stiffness, a history of cancer or weakened immunity, pregnancy-related concerns, or a change in a long-standing pattern. A thunderclap headache is an emergency and typically starts with a non-contrast head CT. MRI is more sensitive for many non-emergency causes."
+ },
+ {
+  "id": "KB-HEAD-TRAUMA",
+  "title": "CT after head injury",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "ct"
+  ],
+  "audience": "all",
+  "tags": [
+   "head injury",
+   "concussion",
+   "head trauma",
+   "fall hit head",
+   "ct head"
+  ],
+  "visual": "brain_ct:normal",
+  "text": "After a head injury, a CT is used when features raise the risk of bleeding or skull fracture, such as loss of consciousness, repeated vomiting, worsening headache, confusion, age 65 or older, a blood thinner, or signs of skull fracture. Validated rules such as the Canadian CT Head Rule (adults) and PECARN (children) help decide, and observation is an alternative for low-risk children. Concussion itself often has a normal CT because it is a functional injury."
+ },
+ {
+  "id": "KB-BRAIN-MRI",
+  "title": "Brain MRI findings in plain language",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "mri"
+  ],
+  "audience": "all",
+  "tags": [
+   "brain mri",
+   "white matter",
+   "white spots",
+   "hyperintensity",
+   "brain lesions",
+   "multiple sclerosis"
+  ],
+  "visual": "brain_ct:normal",
+  "text": "Brain MRI shows small structures that CT cannot. 'White matter hyperintensities' are bright spots that are common with ageing, high blood pressure or migraine and are often not serious, but their meaning depends on age, symptoms and pattern. MRI is used for suspected stroke, tumors, inflammation or demyelinating conditions, and unexplained neurological symptoms. A report phrase such as 'nonspecific' means the finding has several possible causes."
+ },
+ {
+  "id": "KB-APPENDICITIS",
+  "title": "Imaging for suspected appendicitis",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "ultrasound",
+   "ct",
+   "mri"
+  ],
+  "audience": "all",
+  "tags": [
+   "appendicitis",
+   "right lower abdominal pain",
+   "appendix"
+  ],
+  "visual": "",
+  "text": "Ultrasound is the usual first test in children and pregnant people because it avoids radiation, but the appendix is not always seen. In adults CT of the abdomen and pelvis is very accurate. MRI is an option in pregnancy when ultrasound is not conclusive. Severe abdominal pain, fever, vomiting or a rigid abdomen needs urgent medical assessment."
+ },
+ {
+  "id": "KB-GALLBLADDER",
+  "title": "Gallbladder and right upper abdominal pain",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "ultrasound"
+  ],
+  "audience": "all",
+  "tags": [
+   "gallbladder",
+   "gallstones",
+   "cholecystitis",
+   "right upper quadrant pain",
+   "biliary"
+  ],
+  "visual": "",
+  "text": "Ultrasound is the first test for right upper abdominal pain. Gallstones appear as bright echoes with a dark shadow behind them, and gallbladder inflammation can show wall thickening, fluid around the gallbladder and tenderness under the probe. If ultrasound is unclear, other tests such as a nuclear HIDA scan, MRCP or CT may be used. Fever, yellow skin or severe pain needs urgent care."
+ },
+ {
+  "id": "KB-KIDNEY-STONE",
+  "title": "Imaging for kidney stones",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "ct",
+   "ultrasound",
+   "xray"
+  ],
+  "audience": "all",
+  "tags": [
+   "kidney stone",
+   "renal colic",
+   "flank pain",
+   "ureteric stone",
+   "hydronephrosis"
+  ],
+  "visual": "",
+  "text": "Low-dose non-contrast CT is the most accurate test for kidney and ureter stones. Ultrasound avoids radiation and can show a swollen kidney (hydronephrosis) and larger stones, and is often used for children, pregnancy and follow-up. A plain abdominal X-ray (KUB) shows only some stones and is used mainly to follow known stones. Fever with flank pain, or inability to pass urine, needs urgent care."
+ },
+ {
+  "id": "KB-PE",
+  "title": "Suspected pulmonary embolism",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "ct"
+  ],
+  "audience": "all",
+  "tags": [
+   "pulmonary embolism",
+   "pe",
+   "blood clot in lung",
+   "ctpa",
+   "d-dimer",
+   "v/q scan"
+  ],
+  "visual": "chest_ct:normal",
+  "text": "For suspected pulmonary embolism, doctors first estimate the probability. In lower-probability cases a D-dimer blood test may rule it out; otherwise CT pulmonary angiography (CTPA), which uses IV contrast, is the usual imaging test. A ventilation-perfusion (V/Q) scan is an alternative when contrast or radiation is a concern, for example with severe kidney disease or pregnancy. Sudden breathlessness, chest pain or coughing blood needs emergency care."
+ },
+ {
+  "id": "KB-DVT",
+  "title": "Leg swelling and deep vein thrombosis",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "ultrasound"
+  ],
+  "audience": "all",
+  "tags": [
+   "dvt",
+   "deep vein thrombosis",
+   "leg swelling",
+   "calf pain",
+   "clot in leg",
+   "compression ultrasound"
+  ],
+  "visual": "",
+  "text": "Compression ultrasound is the standard test for a suspected clot in a leg vein. A normal vein compresses completely under the probe; a vein containing a clot does not. A D-dimer blood test is sometimes used first in low-risk patients. Treatment decisions are made by the clinician."
+ },
+ {
+  "id": "KB-BREAST",
+  "title": "Breast imaging and BI-RADS categories",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "xray",
+   "ultrasound",
+   "mri"
+  ],
+  "audience": "all",
+  "tags": [
+   "mammogram",
+   "bi-rads",
+   "birads",
+   "breast lump",
+   "breast ultrasound",
+   "breast mri",
+   "dense breasts"
+  ],
+  "visual": "",
+  "text": "Mammography is the main screening test. Ultrasound is often used to evaluate a lump, especially in younger women or dense breasts, and MRI is used for some high-risk people. BI-RADS is the standard report scale: 0 means more imaging is needed, 1 negative, 2 benign, 3 probably benign (short-interval follow-up, usually around 6 months, with a very low chance of cancer), 4 suspicious (biopsy is usually advised), 5 highly suggestive of cancer, and 6 known biopsy-proven cancer. Dense breast tissue can hide findings and is common."
+ },
+ {
+  "id": "KB-THYROID",
+  "title": "Thyroid nodules on ultrasound",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "ultrasound"
+  ],
+  "audience": "all",
+  "tags": [
+   "thyroid",
+   "thyroid nodule",
+   "ti-rads",
+   "tirads",
+   "goiter"
+  ],
+  "visual": "",
+  "text": "Thyroid nodules are very common and most are benign. Ultrasound describes features such as size, solid or cystic makeup, margins and calcifications, and systems such as TI-RADS convert these into a risk category. Needle biopsy is recommended based on the category and size, not on every nodule. Blood tests of thyroid function are usually done as well."
+ },
+ {
+  "id": "KB-PREG-US",
+  "title": "Ultrasound in pregnancy",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "ultrasound"
+  ],
+  "audience": "all",
+  "tags": [
+   "pregnancy ultrasound",
+   "fetal anatomy scan",
+   "dating scan",
+   "prenatal",
+   "20 week scan"
+  ],
+  "visual": "",
+  "text": "Ultrasound uses sound waves, not radiation, and is the main imaging test in pregnancy. An early scan confirms the pregnancy location and dates it; a detailed anatomy scan is usually done at about 18 to 22 weeks to examine the baby's organs, placenta and fluid. Ultrasound cannot detect every abnormality, so a normal scan is reassuring but not a guarantee."
+ },
+ {
+  "id": "KB-PREG-IMAGING",
+  "title": "Other imaging during pregnancy",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "xray",
+   "ct",
+   "mri"
+  ],
+  "audience": "all",
+  "tags": [
+   "pregnant",
+   "x-ray during pregnancy",
+   "ct in pregnancy",
+   "mri in pregnancy",
+   "gadolinium",
+   "fetal radiation"
+  ],
+  "visual": "",
+  "text": "Ultrasound and MRI without gadolinium are preferred in pregnancy. X-rays of the chest or limbs deliver a very small dose to the baby because the beam is far from the uterus. CT of the abdomen or pelvis gives a higher dose and is used when the benefit is clear. Gadolinium contrast is generally avoided unless essential. Always tell the imaging team about a possible pregnancy before a scan."
+ },
+ {
+  "id": "KB-ECHO",
+  "title": "Echocardiogram (heart ultrasound)",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "ultrasound"
+  ],
+  "audience": "all",
+  "tags": [
+   "echocardiogram",
+   "echo",
+   "ejection fraction",
+   "lvef",
+   "heart valve",
+   "heart failure",
+   "heart ultrasound"
+  ],
+  "visual": "heart_echo:normal",
+  "text": "An echocardiogram uses ultrasound to show heart chambers, walls, valves and blood flow. Left ventricular ejection fraction (LVEF), the share of blood pumped out with each beat, is normally about 55 to 70 percent; lower values suggest the heart muscle is pumping less strongly and the cardiologist interprets them with symptoms. Echo also shows valve narrowing or leakage and fluid around the heart. It involves no radiation."
+ },
+ {
+  "id": "KB-CAC",
+  "title": "Coronary artery calcium score",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "ct"
+  ],
+  "audience": "all",
+  "tags": [
+   "calcium score",
+   "coronary calcium",
+   "agatston",
+   "cac",
+   "heart ct"
+  ],
+  "visual": "chest_ct:normal",
+  "text": "A coronary artery calcium (CAC) scan is a low-dose non-contrast CT that measures calcified plaque in heart arteries. A score of 0 means no detected calcium and a low short-term risk; higher scores (1 to 99, 100 to 399, 400 or more) mean progressively more plaque and higher risk. It informs prevention decisions such as cholesterol treatment and does not show how narrowed an artery is. A cardiology or primary care clinician interprets it."
+ },
+ {
+  "id": "KB-AAA",
+  "title": "Abdominal aortic aneurysm",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "ultrasound",
+   "ct"
+  ],
+  "audience": "all",
+  "tags": [
+   "aortic aneurysm",
+   "aaa",
+   "aorta",
+   "aneurysm",
+   "enlarged aorta"
+  ],
+  "visual": "",
+  "text": "An abdominal aortic aneurysm is a widening of the main abdominal artery. Ultrasound is the usual screening and surveillance test, and CT gives precise measurements. In the US, one-time ultrasound screening is recommended for men aged 65 to 75 who have ever smoked. Repair is generally considered when the aorta reaches about 5.5 cm in men, grows quickly or causes symptoms; smaller aneurysms are monitored. Sudden severe abdominal or back pain is an emergency."
+ },
+ {
+  "id": "KB-DEXA",
+  "title": "Bone density (DEXA) scan",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "xray"
+  ],
+  "audience": "all",
+  "tags": [
+   "dexa",
+   "dxa",
+   "bone density",
+   "t-score",
+   "osteoporosis",
+   "osteopenia"
+  ],
+  "visual": "",
+  "text": "A DEXA scan uses a very low X-ray dose to measure bone density, usually at the spine and hip. The T-score compares you to a healthy young adult: -1.0 or higher is normal, between -1.0 and -2.5 is low bone mass (osteopenia), and -2.5 or lower is osteoporosis. Treatment decisions also consider age, fracture history and other risk factors, often through a fracture-risk estimate."
+ },
+ {
+  "id": "KB-DISC",
+  "title": "Disc herniation and sciatica on MRI",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "mri"
+  ],
+  "audience": "all",
+  "tags": [
+   "disc herniation",
+   "herniated disc",
+   "slipped disc",
+   "sciatica",
+   "disc bulge",
+   "pinched nerve",
+   "radiculopathy"
+  ],
+  "visual": "spine_mri:disc",
+  "text": "A disc bulge or herniation means disc material extends beyond its normal edge and may press on a nerve root, causing sciatica (pain, numbness or weakness down the leg). MRI shows this well, but disc bulges are also common in people without pain, so the result is matched to symptoms and exam. Most sciatica improves over weeks; MRI is usually considered if severe or progressive weakness, bladder or bowel problems, or persistent symptoms after about 6 weeks, especially if surgery or injection is being considered."
+ },
+ {
+  "id": "KB-SINUS",
+  "title": "Sinus imaging",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "ct"
+  ],
+  "audience": "all",
+  "tags": [
+   "sinusitis",
+   "sinus ct",
+   "sinus infection",
+   "nasal"
+  ],
+  "visual": "",
+  "text": "Acute sinusitis is usually diagnosed from symptoms and does not need imaging. CT of the sinuses is used for chronic or recurrent sinusitis, before sinus surgery, or when complications such as eye swelling or severe headache are suspected. Mucosal thickening on CT is common and does not always cause symptoms."
+ },
+ {
+  "id": "KB-CONTRAST",
+  "title": "Contrast dye and kidney disease or allergy",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "ct",
+   "mri"
+  ],
+  "audience": "all",
+  "tags": [
+   "contrast",
+   "iodinated contrast",
+   "gadolinium",
+   "contrast allergy",
+   "kidney function",
+   "egfr",
+   "contrast kidney"
+  ],
+  "visual": "",
+  "text": "Iodinated CT contrast can rarely cause allergic-type reactions and can affect kidney function, mainly in people with significantly reduced kidney function, so the team may check eGFR first and may adjust hydration or the plan. Gadolinium MRI contrast has a very small risk of nephrogenic systemic fibrosis, mostly with older agents in severe kidney disease; modern group II agents carry a very low risk. People with a past contrast reaction should tell the team, because premedication or another test may be used."
+ },
+ {
+  "id": "KB-LUNG-SCREEN",
+  "title": "Lung cancer screening with low-dose CT",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "ct"
+  ],
+  "audience": "all",
+  "tags": [
+   "lung cancer screening",
+   "ldct",
+   "low dose ct",
+   "pack-year",
+   "smoker screening"
+  ],
+  "visual": "chest_ct:normal",
+  "text": "In the US, annual low-dose CT lung cancer screening is recommended for adults aged 50 to 80 with at least a 20 pack-year smoking history who currently smoke or quit within the past 15 years. Screening can find nodules; most are benign and are followed using structured categories such as Lung-RADS. Screening is not for people with symptoms, who need diagnostic testing."
+ },
+ {
+  "id": "KB-PET",
+  "title": "PET/CT scans",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "ct"
+  ],
+  "audience": "all",
+  "tags": [
+   "pet",
+   "pet scan",
+   "pet/ct",
+   "suv",
+   "fdg",
+   "hot spot",
+   "metabolic"
+  ],
+  "visual": "",
+  "text": "PET/CT combines a CT with a scan that shows how active tissues are, using a small amount of radioactive sugar (FDG). Active areas appear bright. It is used to stage and monitor some cancers and to investigate some infections and inflammation. A bright area is not proof of cancer, because infection and inflammation can also be active, and some cancers are not bright."
+ },
+ {
+  "id": "KB-OVARIAN-CYST",
+  "title": "Ovarian cysts on pelvic ultrasound",
+  "source": "RadGuide curated summary (original text; verify with the society guideline / MedlinePlus)",
+  "modality": [
+   "ultrasound"
+  ],
+  "audience": "all",
+  "tags": [
+   "ovarian cyst",
+   "pelvic ultrasound",
+   "adnexal",
+   "cyst on ovary",
+   "pelvic pain"
+  ],
+  "visual": "",
+  "text": "Simple ovarian cysts, thin-walled and fluid-filled, are common and usually benign, especially before menopause, and often disappear on their own. Ultrasound describes size and features; complex or solid features, larger size or symptoms may lead to follow-up imaging or specialist review. Sudden severe pelvic pain needs urgent care."
+ }
+]
